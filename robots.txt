@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /ig/
 Disallow: /servicedeck/
+Disallow: /reference/
 
 Sitemap: https://danea.kr/sitemap.xml
