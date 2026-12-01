@@ -523,7 +523,7 @@ table.mx{width:100%;border-collapse:collapse;min-width:880px}
               <li><b>5</b>재참여<span>다음 제품, 다음 달로</span></li>
             </ol>
           </div>
-          <div class="svs"><a href="services.html#store-boosting">Store Boosting</a><a href="services.html#ugc">일반 체험단</a><a href="services.html#tts-incubation">TTS Incubation</a><a href="services.html#tts-monthly">월 운영</a><a href="services.html#volume-seeding">Affiliate Volume Seeding</a></div>
+          <div class="svs"><a href="services.html#store-boosting">Store Boosting</a><a href="services.html#ugc">UGC Creator</a><a href="services.html#tts-incubation">TTS Incubation</a><a href="services.html#tts-monthly">월 운영</a><a href="services.html#volume-seeding">Affiliate Volume Seeding</a></div>
         </article>
 
         <article class="stepb" id="s3">
@@ -666,7 +666,7 @@ table.mx{width:100%;border-collapse:collapse;min-width:880px}
       <details><summary>판매 계정은 누구 명의로 운영하나요?</summary><p class="a"><span class="s">계정은 처음부터 끝까지 브랜드 명의입니다. </span><span class="s">틱톡샵 운영이 필요한 서비스는 셀러센터에서 하위 사용자 권한만 받아 진행합니다.</span></p></details>
       <details><summary>서비스 비용 말고 따로 드는 비용이 있나요?</summary><p class="a"><span class="s">제품비, 샘플비, 배송비, 광고비는 따로 듭니다. </span><span class="s">틱톡샵은 크리에이터 커미션도 브랜드가 정해 부담합니다. </span><span class="s">Store Boosting은 여기에 제품가의 10%(미국 판매세와 송금 <span class="nw">수수료)가</span> 더해집니다.</span></p></details>
       <details><summary>결과가 기대만큼 나오지 않으면 어떻게 하나요?</summary><p class="a"><span class="s">매출과 순위는 약속드리지 않습니다. </span><span class="s">대신 월간 리포트에서 반응이 약한 소구점과 크리에이터를 빼고, 다음 달 예산을 반응이 좋은 쪽으로 옮깁니다.</span></p></details>
-      <details><summary>틱톡샵이 아직 없는데 시작할 수 있나요?</summary><p class="a"><span class="s">네. 틱톡샵 입점부터 맡습니다. </span><span class="s">TTS Incubation의 45일은 샵이 열린 날부터 계산하고, 입점 심사 기간은 따로 잡습니다. </span><span class="s">그사이 아마존 서비스와 Hook Testing은 바로 시작할 수 있습니다.</span></p></details>
+      <details><summary>틱톡샵이 아직 없는데 시작할 수 있나요?</summary><p class="a"><span class="s">네. 틱톡샵 입점부터 맡습니다. </span><span class="s">TTS Incubation의 45일은 샵이 열리고 미국 재고가 출고 가능한 날부터 셉니다. </span><span class="s">입점 심사와 재고 입고 기간은 따로 셉니다. </span><span class="s">그사이 아마존 서비스와 Hook Testing은 바로 시작할 수 있습니다.</span></p></details>
     </div>
   </div>
 </section>
@@ -784,11 +784,11 @@ table.mx{width:100%;border-collapse:collapse;min-width:880px}
   ];
   var SV = [
     {id:'store-boosting', n:'Store Boosting', s:'판매 기록', d:'미국 거주 구매자가 직접 결제하고 콘텐츠를 올립니다.', c:['amz','both','ret']},
-    {id:'ugc', n:'일반 체험단', s:'콘텐츠 물량', d:'카테고리에 맞는 크리에이터가 릴스로 영상 물량을 만듭니다.', c:['amz','ret','grow']},
+    {id:'ugc', n:'UGC Creator', s:'콘텐츠 물량', d:'카테고리에 맞는 크리에이터가 릴스로 영상 물량을 만듭니다.', c:['amz','ret','grow']},
     {id:'hook-testing', n:'Hook Testing', s:'소구점 검증', d:'소구점을 나눠 찍고 첫 6초 시청률로 Winning Hook을 고릅니다.', c:['amz','both','ret']},
     {id:'power-micro', n:'Power Micro', s:'전환', d:'팔로워 2만~5만 크리에이터가 Winning Hook으로 온라인 주문을 받습니다.', c:['amz','ret']},
     {id:'mid-macro', n:'Mid · Macro', s:'확산', d:'행사 구간에 도달이 큰 크리에이터로 크게 퍼뜨립니다.', c:['amz','both','ret','grow']},
-    {id:'tts-incubation', n:'TTS Incubation', s:'입점과 첫 데이터', d:'입점부터 45일 안에 첫 구매 데이터와 초대 구조를 만들고, 운영 체계까지 넘겨드립니다.', c:['tts','both']},
+    {id:'tts-incubation', n:'TTS Incubation', s:'입점과 첫 데이터', d:'입점을 마친 뒤 45일 동안 첫 구매 데이터와 초대 구조를 만들고, 운영 체계까지 넘겨드립니다.', c:['tts','both']},
     {id:'tts-monthly', n:'월 운영', s:'인큐베이션 이후', d:'직접 운영이 번거로울 때 초대와 CRM 메시지를 매달 이어 갑니다.', c:['tts']},
     {id:'volume-seeding', n:'Affiliate Volume Seeding', s:'콘텐츠 폭', d:'L1 이상 크리에이터 여러 명이 한 편씩 올려 접점을 넓힙니다. 올라온 콘텐츠만 청구합니다.', c:['tts']},
     {id:'conversion', n:'Conversion Affiliate', s:'옵션 · 전환', d:'GMV 실적이 있는 L3 이상 크리에이터와 전환 영상을 만듭니다.', c:['tts','both','grow']},
@@ -822,11 +822,11 @@ table.mx{width:100%;border-collapse:collapse;min-width:880px}
   ];
   var S = {
     sb:['store-boosting','Store Boosting','미국 거주 구매자의 실구매로 판매 기록을 만듭니다.'],
-    ug:['ugc','일반 체험단','카테고리에 맞는 크리에이터 릴스로 영상 물량을 만듭니다.'],
+    ug:['ugc','UGC Creator','카테고리에 맞는 크리에이터 릴스로 영상 물량을 만듭니다.'],
     ht:['hook-testing','Hook Testing','소구점을 나눠 찍고 6초 시청률로 Winning Hook을 고릅니다.'],
     pm:['power-micro','Power Micro','Winning Hook으로 온라인 주문을 받습니다.'],
     mm:['mid-macro','Mid · Macro','행사 구간에 크게 퍼뜨립니다.'],
-    la:['tts-incubation','TTS Incubation','입점부터 45일 동안 첫 판매 데이터와 초대 구조를 엽니다.'],
+    la:['tts-incubation','TTS Incubation','입점을 마친 뒤 45일 동안 첫 판매 데이터와 초대 구조를 엽니다.'],
     mo:['tts-monthly','월 운영','초대와 CRM을 매달 이어 갑니다.'],
     ds:['volume-seeding','Affiliate Volume Seeding','여러 크리에이터가 한 편씩 올려 접점을 넓힙니다.'],
     cs:['consulting','미국 진출 전략 리포트','첫 진입 채널과 그 근거를 문서로 정리합니다. 실행 계약 시 비용은 전액 차감합니다.'],
